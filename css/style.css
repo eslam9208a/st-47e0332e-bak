@@ -278,3 +278,9 @@ input{-webkit-user-select:text;user-select:text}
 /* Motivational banner */
 .motiv{margin:12px 0 2px;padding:12px 16px;border-radius:13px;background:rgba(10,12,26,.55);border:1px solid rgba(178,75,255,.3);text-align:center;font-weight:800;font-size:1em;line-height:1.8;background-image:linear-gradient(90deg,#00f0ff,#b24bff,#ff3da6,#ffb347,#00f0ff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:motivflow 6s linear infinite;filter:drop-shadow(0 0 12px rgba(178,75,255,.35))}
 @keyframes motivflow{to{background-position:300% 0}}
+.qtimer{display:inline-block;margin-inline-start:10px;padding:2px 12px;border-radius:20px;background:rgba(0,240,255,.08);border:1px solid rgba(0,240,255,.35);color:#7ff7ff;font-weight:800;font-size:.95em;min-width:54px;text-align:center}
+.qtimer.low{background:rgba(255,61,61,.12);border-color:rgba(255,61,61,.6);color:#ff8080;animation:qtp 1s infinite}
+@keyframes qtp{50%{opacity:.5}}
+.vwarn{position:fixed;top:14px;left:50%;transform:translate(-50%,-140%);z-index:999;background:rgba(30,10,20,.95);border:1px solid rgba(255,61,61,.6);color:#ffb3b3;padding:12px 18px;border-radius:12px;font-weight:700;font-size:.92em;max-width:88%;text-align:center;transition:transform .35s;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+.vwarn.on{transform:translate(-50%,0)}
+.vwarn2{margin:0 auto 12px;background:rgba(255,61,61,.1);border:1px solid rgba(255,61,61,.45);color:#ffb3b3;padding:10px 16px;border-radius:12px;text-align:center;font-weight:700}
