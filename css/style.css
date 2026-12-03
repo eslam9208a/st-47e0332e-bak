@@ -240,3 +240,41 @@ input{-webkit-user-select:text;user-select:text}
 .audr .adur{color:var(--mut);font-size:13px;flex:0 0 auto}
 .audr.on{border-color:var(--ok);box-shadow:0 0 16px rgba(44,255,154,.35)}
 
+/* Leaderboard */
+.lbwide{display:block;margin-top:10px;padding:13px 16px;border-radius:14px;border:2px solid rgba(255,61,166,.5);background:rgba(255,61,166,.08);color:var(--ink);text-align:center;text-decoration:none;transition:border-color .25s,box-shadow .25s,transform .25s}
+.lbwide:hover{border-color:var(--c3);box-shadow:0 0 18px rgba(255,61,166,.35);transform:scale(1.01)}
+.lbwide .lbt{font-weight:800}
+.lbwide small{display:block;color:var(--mut);font-size:.8em;margin-top:2px}
+.lbbox{margin-top:14px}
+.lbh{font-weight:800;font-size:1.1em;margin-bottom:6px;text-align:center}
+.lbs{text-align:center;margin-bottom:8px}
+.lbedit{color:var(--c1);font-size:.85em}
+.lbin{display:block;width:100%;max-width:280px;margin:0 auto 10px;padding:11px 14px;border-radius:12px;border:2px solid var(--cardb);background:rgba(255,255,255,.05);color:var(--ink);font:inherit;text-align:center}
+.lbin:focus{outline:none;border-color:var(--c1);box-shadow:0 0 14px rgba(0,240,255,.25)}
+.lbmsg{text-align:center;margin-top:8px;min-height:1.3em;color:var(--bad);font-size:.92em}
+.lbmsg.ok{color:var(--ok)}
+.lbchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
+.lbchip{padding:7px 14px;border-radius:999px;border:1.5px solid var(--cardb);color:var(--ink);font-size:.9em;background:rgba(255,255,255,.04);text-decoration:none;transition:border-color .25s,box-shadow .25s}
+.lbchip.on{border-color:var(--c1);color:var(--c1);box-shadow:0 0 12px rgba(0,240,255,.25)}
+.lbrow{display:flex;align-items:center;gap:10px;padding:11px 8px;border-bottom:1px solid rgba(255,255,255,.07)}
+.lbrow:last-child{border-bottom:0}
+.lbrow.t3 .lbname{font-weight:800}
+.lbmed{width:34px;text-align:center;font-size:1.15em;flex:none}
+.lbrank{display:inline-block;min-width:24px;height:24px;line-height:24px;border-radius:8px;background:rgba(255,255,255,.07);text-align:center;font-size:.85em}
+.lbname{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lbquiz{color:var(--mut);font-size:.8em;max-width:38%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lbscore{color:var(--c1);font-weight:700;white-space:nowrap}
+.lbtime{color:var(--mut);font-size:.78em;white-space:nowrap}
+.lbload{text-align:center;padding:18px;color:var(--mut)}
+.admstats{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.admstat{flex:1;min-width:90px;text-align:center;padding:12px 8px;border-radius:14px;border:1.5px solid var(--cardb);background:rgba(255,255,255,.04)}
+.admstat b{display:block;font-size:1.6em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.admstat span{color:var(--mut);font-size:.85em}
+/* Name capture */
+#gname{width:100%;margin-top:8px;padding:11px 14px;border-radius:14px;border:1px solid var(--cardb);background:rgba(255,255,255,.06);color:#fff;font-size:16px;font-weight:600;text-align:center;outline:none;transition:border-color .25s,box-shadow .25s}
+#gname:focus{border-color:rgba(0,240,255,.7);box-shadow:0 0 18px -2px rgba(0,240,255,.5)}
+.nmov{position:fixed;inset:0;z-index:60;display:flex;align-items:center;justify-content:center;background:rgba(4,4,10,.82);backdrop-filter:blur(6px);padding:20px}
+.nmbox{background:var(--bg2);border:2px solid var(--cardb);border-radius:20px;padding:22px 18px;max-width:340px;width:100%;box-shadow:0 0 40px rgba(178,75,255,.25);animation:pop .4s both}
+/* Motivational banner */
+.motiv{margin:12px 0 2px;padding:12px 16px;border-radius:13px;background:rgba(10,12,26,.55);border:1px solid rgba(178,75,255,.3);text-align:center;font-weight:800;font-size:1em;line-height:1.8;background-image:linear-gradient(90deg,#00f0ff,#b24bff,#ff3da6,#ffb347,#00f0ff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;animation:motivflow 6s linear infinite;filter:drop-shadow(0 0 12px rgba(178,75,255,.35))}
+@keyframes motivflow{to{background-position:300% 0}}
