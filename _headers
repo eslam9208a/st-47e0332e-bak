@@ -4,3 +4,12 @@
   Content-Security-Policy: frame-ancestors 'none'
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
+/js/*
+  Cache-Control: no-cache
+/data/*
+  Cache-Control: no-cache
+
+/*.html
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache
