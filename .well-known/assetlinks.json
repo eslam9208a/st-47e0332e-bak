@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.asa.review",
+    "sha256_cert_fingerprints": ["02:E5:8E:F2:DA:32:82:41:51:12:77:FC:E7:7E:15:84:D4:DB:28:3F:21:66:35:E0:24:92:17:19:D2:3D:DA:2C"]
+  }
+}]
