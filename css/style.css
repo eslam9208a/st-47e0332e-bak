@@ -251,6 +251,9 @@ input{-webkit-user-select:text;user-select:text}
 .lbedit{color:var(--c1);font-size:.85em}
 .lbin{display:block;width:100%;max-width:280px;margin:0 auto 10px;padding:11px 14px;border-radius:12px;border:2px solid var(--cardb);background:rgba(255,255,255,.05);color:var(--ink);font:inherit;text-align:center}
 .lbin:focus{outline:none;border-color:var(--c1);box-shadow:0 0 14px rgba(0,240,255,.25)}
+.lbnamerow{display:flex;gap:8px;justify-content:center;align-items:center;margin-bottom:10px}
+.lbnamerow .lbin{margin:0;flex:0 1 220px}
+.lbnamerow .btn{padding:10px 18px}
 .lbmsg{text-align:center;margin-top:8px;min-height:1.3em;color:var(--bad);font-size:.92em}
 .lbmsg.ok{color:var(--ok)}
 .lbchips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:12px 0}
